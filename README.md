@@ -1,25 +1,24 @@
-# Hi! Girum Tilahun here.
+<a href="https://girum54.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://girum54.github.io/city-night.webp">
+    <img src="https://girum54.github.io/city-day.webp" width="100%" alt="A small green 3D city cut into rock, with my name, ግሩም, standing over it. Click to step inside.">
+  </picture>
+</a>
 
-<br>
+# I build and sustain big systems.
 
-## Languages
+I'm Girum Tilahun, a software engineer. That city is my portfolio: every building is something I've worked on, and now and then one breaks. **[Step inside and help keep it running.](https://girum54.github.io)**
 
-| Language | Repos | % |
-|----------|-------|---|
-| JavaScript | 2 | 50.0% |
-| TypeScript | 2 | 50.0% |
+### Out in the open
 
-<br><br>
+- **[GiveMeWord](https://github.com/girum54/GiveMeWord_bot)**: a Telegram bot that sends Bible chapters at the hour you choose, in English or Amharic
+- **[GiveMePsalms](https://github.com/girum54/GiveMePsalms_bot)**: one Psalm a day, in order
+- **[Event scheduler](https://github.com/girum54/Custom-Event-Scheduler-Full-Stack-Web-App-)**: a calendar for awkward repeats, like every third Thursday
 
-## ✨ Stats
+### Behind closed doors
 
-- **Public Repos**: 7
-- **Followers**: 3
-- **Following**: 7
-- **Account Created**: 2021-03-06
+Sales, underwriting and claims systems for an insurance brokerage, built with teammates in TypeScript, React, NestJS and PostgreSQL.
 
-<br><br>
+### Say hello
 
-```
-💌 girumtilahun54@gmail.com
-```
+[LinkedIn](https://www.linkedin.com/in/girum-tilahun-217a0b212) · [girumtilahun54@gmail.com](mailto:girumtilahun54@gmail.com)
