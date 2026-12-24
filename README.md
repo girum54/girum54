@@ -1,23 +1,19 @@
 <a href="https://girum54.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://girum54.github.io/garden-night.webp">
-    <img src="https://girum54.github.io/garden-day.webp" width="100%" alt="A small green 3D garden of fruit trees growing on cut rock, with my name, ግሩም, standing over it. Click to step inside.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://girum54.github.io/company-night.webp">
+    <img src="https://girum54.github.io/company-day.webp" width="100%" alt="A small 3D company in red and blue, seen from above, with clients, staff and insurers at work in six rooms. Click to step inside.">
   </picture>
 </a>
 
 # I build and sustain big systems.
 
-I'm Girum Tilahun, a software engineer. That garden is my portfolio: every tree is something I've worked on, its fruit is what it does for people, and now and then one runs dry. **[Step inside and help me water it.](https://girum54.github.io)**
+I'm Girum Tilahun, a software engineer. That's my portfolio: a company at work on the system I look after. The tower in the middle is the system, and I'm the one in the yellow hat. **[Step inside and follow a client through it.](https://girum54.github.io)**
 
-### Out in the open
+### What I work on
 
-- **[GiveMeWord](https://github.com/girum54/GiveMeWord_bot)**: a Telegram bot that sends Bible chapters at the hour you choose, in English or Amharic
-- **[GiveMePsalms](https://github.com/girum54/GiveMePsalms_bot)**: one Psalm a day, in order
-- **[Event scheduler](https://github.com/girum54/Custom-Event-Scheduler-Full-Stack-Web-App-)**: a calendar for awkward repeats, like every third Thursday
+An ERP that runs an insurance brokerage, from the first sales call to the last payment. It covers sales, underwriting, policies, claims, finance and access.
 
-### Behind closed doors
-
-Sales, underwriting and claims systems for an insurance brokerage, built with teammates in TypeScript, React, NestJS and PostgreSQL.
+I've made about 2,700 changes to it since July 2024, roughly half of all the changes ever made to it, alongside a small team. It's built with TypeScript, React, Next.js, NestJS and PostgreSQL.
 
 ### Say hello
 
