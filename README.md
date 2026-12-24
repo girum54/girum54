@@ -1,13 +1,13 @@
 <a href="https://girum54.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://girum54.github.io/temples-night.webp">
-    <img src="https://girum54.github.io/temples-day.webp" width="100%" alt="A small green 3D city of temples cut into rock, with my name, ግሩም, standing over it. Click to step inside.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://girum54.github.io/garden-night.webp">
+    <img src="https://girum54.github.io/garden-day.webp" width="100%" alt="A small green 3D garden of fruit trees growing on cut rock, with my name, ግሩም, standing over it. Click to step inside.">
   </picture>
 </a>
 
 # I build and sustain big systems.
 
-I'm Girum Tilahun, a software engineer. That city is my portfolio: every temple is something I've worked on, and now and then one breaks. **[Step inside and help keep it running.](https://girum54.github.io)**
+I'm Girum Tilahun, a software engineer. That garden is my portfolio: every tree is something I've worked on, its fruit is what it does for people, and now and then one runs dry. **[Step inside and help me water it.](https://girum54.github.io)**
 
 ### Out in the open
 
