@@ -1,20 +1,22 @@
 <a href="https://girum54.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://girum54.github.io/company-night.webp">
-    <img src="https://girum54.github.io/company-day.webp" width="100%" alt="A small 3D company in red and blue, seen from above, with clients, staff and insurers at work in six rooms. Click to step inside.">
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+    <img src="./banner-light.svg" width="100%" alt="Girum Tilahun — Software Engineer. I build and sustain production software systems.">
   </picture>
 </a>
 
-# I build and sustain big systems.
+I build and sustain **production software systems**. Most of my day-to-day work goes into an ERP for an insurance brokerage — keeping it fast, accurate, and dependable for the people who run their business on it.
 
-I'm Girum Tilahun, a software engineer. That's my portfolio: a company at work on the system I look after. The tower in the middle is the system, and I'm the one in the yellow hat. **[Step inside and follow a client through it.](https://girum54.github.io)**
+Shipping a feature is only the start. I care just as much about keeping systems healthy, clear, and maintainable long after launch.
 
-### What I work on
+### Background & Stack
 
-An ERP that runs an insurance brokerage, from the first sales call to the last payment. It covers sales, underwriting, policies, claims, finance and access.
+- **2024 — Now** · Software Engineer · Production ERP — building, maintaining, and evolving a live business system alongside a small team.
+- **Education** · MSc & BSc in Software Engineering.
+- **Stack** · TypeScript · React · Next.js · React Native · NestJS · Express · PostgreSQL · Drizzle · Sequelize · Better Auth
 
-I've made about 2,700 changes to it since July 2024, roughly half of all the changes ever made to it, alongside a small team. It's built with TypeScript, React, Next.js, NestJS and PostgreSQL.
+### Contact
 
-### Say hello
+[girumtilahun54@gmail.com](mailto:girumtilahun54@gmail.com) · [LinkedIn](https://www.linkedin.com/in/girum-tilahun-217a0b212) · [girum54.github.io](https://girum54.github.io)
 
-[LinkedIn](https://www.linkedin.com/in/girum-tilahun-217a0b212) · [girumtilahun54@gmail.com](mailto:girumtilahun54@gmail.com)
+*Happy Holidays.*
