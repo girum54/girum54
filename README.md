@@ -13,7 +13,12 @@ Shipping a feature is only the start. I care just as much about keeping systems 
 
 - **2024 — Now** · Software Engineer · Production ERP — building, maintaining, and evolving a live business system alongside a small team.
 - **Education** · MSc & BSc in Software Engineering.
-- **Stack** · TypeScript · React · Next.js · React Native · NestJS · Express · PostgreSQL · Drizzle · Sequelize · Better Auth
+- **Stack**
+  - **Web** · TypeScript · React · Next.js · Tailwind CSS
+  - **Backend** · NestJS · PostgreSQL · Drizzle · Supabase
+  - **Mobile** · Flutter · React Native
+  - **AI** · Claude API
+  - **Delivery** · GitHub Actions · Nginx · Vitest
 
 ### Contact
 
